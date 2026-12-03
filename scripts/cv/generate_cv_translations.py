@@ -269,7 +269,7 @@ def build_html(lang: str, t: dict, photo: str) -> str:
     <a href="mailto:nnannaokechukwu1@gmail.com"><img src="{icon['mail']}" alt=""><span dir="ltr">nnannaokechukwu1@gmail.com</span></a>
     <a href="https://wa.me/{phone_digits}"><img src="{icon['whatsapp']}" alt=""><span dir="ltr">{e(t['phone'])}</span></a>
     <span><img src="{icon['pin']}" alt="">{e(t['location'])}</span>
-    <a href="https://wintas01.github.io/portfolio01/"><img src="{icon['globe']}" alt=""><span dir="ltr">wintas01.github.io/portfolio01</span></a>
+    <a href="https://wintas.online/"><img src="{icon['globe']}" alt=""><span dir="ltr">wintas.online</span></a>
     <a href="https://github.com/wintas01"><img src="{icon['github']}" alt=""><span dir="ltr">github.com/wintas01</span></a>
   </div>
   <div class="content">

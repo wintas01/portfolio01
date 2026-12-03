@@ -595,7 +595,7 @@
       "onWebsite": true,
       "onCV": false,
       "badge": "template",
-      "href": "https://wintas01.github.io/portfolio01/templates/neon/",
+      "href": "https://wintas.online/templates/neon/",
       "linkLabel": "liveDemo",
       "codeHref": "https://github.com/wintas01/portfolio-template-1",
       "preview": "project-previews/neon-template-mockup.png",
@@ -642,7 +642,7 @@
       "onWebsite": true,
       "onCV": false,
       "badge": "template",
-      "href": "https://wintas01.github.io/portfolio01/templates/echo/",
+      "href": "https://wintas.online/templates/echo/",
       "linkLabel": "liveDemo",
       "codeHref": "https://github.com/wintas01/portfolio-template-2",
       "preview": "project-previews/echo-template-mockup.png",
@@ -692,7 +692,7 @@
       "cvLinks": [
         {
           "label": "live",
-          "url": "wintas01.github.io/portfolio01"
+          "url": "wintas.online"
         },
         {
           "label": "source",

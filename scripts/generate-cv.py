@@ -138,7 +138,7 @@ def header(c):
     x = icon_item(c, x, y, "whatsapp", "0708 306 6127", "https://wa.me/2347083066127")
     icon_item(c, x, y, "pin", "Imo State, Nigeria")
     y -= 15
-    x = icon_item(c, RIGHT_X, y, "globe", "wintas01.github.io/portfolio01", "https://wintas01.github.io/portfolio01/")
+    x = icon_item(c, RIGHT_X, y, "globe", "wintas.online", "https://wintas.online/")
     icon_item(c, x, y, "github", "github.com/wintas01", "https://github.com/wintas01")
     return bar_y - 62
 
@@ -256,7 +256,7 @@ PROJECTS = [
         "TYPESCRIPT",
         "PORTFOLIO WEBSITE",
         ["Designed and published this portfolio, with live project previews and GitHub activity."],
-        f"Live: {link('wintas01.github.io/portfolio01')}  ·  Source: {link('github.com/wintas01/portfolio01')}",
+        f"Live: {link('wintas.online')}  ·  Source: {link('github.com/wintas01/portfolio01')}",
     ),
 ]
 
