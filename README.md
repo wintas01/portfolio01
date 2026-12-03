@@ -4,9 +4,9 @@ A personal portfolio website built to showcase my projects, skills, and digital 
 
 ---
 
-## 🚀 Live Preview
+## 🚀 Live Site
 
-> (https://wintas.online/)
+👉 **[wintas.online](https://wintas.online)**
 
 ---
 
@@ -75,6 +75,7 @@ pnpm dev
 
 ## 📬 Contact & Socials
 
+- 🌍 Website: [wintas.online](https://wintas.online)
 - 🌐 GitHub: [@wintas01](https://github.com/wintas01)
 - 📺 YouTube: [WINTAS BLOG](https://youtube.com/@WintasBlog)
 - 💬 Telegram: [WINTAS BLOG](https://t.me/WintasBlog)
