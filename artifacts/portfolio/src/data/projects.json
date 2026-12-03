@@ -266,8 +266,8 @@
       "cvRank": 3,
       "text": {
         "en": {
-          "description": "Web app that generates ID cards in bulk, so staff no longer design each card by hand in Canva or other design software. It has generated thousands of ID cards. I led the team that built it and wrote part of the code.",
-          "cvKicker": "Team lead  ·  Python  ·  FastAPI",
+          "description": "Web app that generates ID cards in bulk, so staff no longer design each card by hand in Canva or other design software. It has generated thousands of ID cards. I led the team that built it and wrote part of the code. The software is owned by TITANS, a software company.",
+          "cvKicker": "TITANS  ·  Team lead  ·  Python  ·  FastAPI",
           "cvTitle": "Intelligent ID Card Generator",
           "cvBullets": [
             "Led the team behind a web app that makes ID cards in bulk, not by hand in Canva.",
@@ -275,8 +275,8 @@
           ]
         },
         "fr": {
-          "description": "Application web qui génère des cartes d'identité en masse, pour ne plus concevoir chaque carte à la main dans Canva ou d'autres logiciels. Elle a déjà généré des milliers de cartes. J'ai dirigé l'équipe qui l'a développée et écrit une partie du code.",
-          "cvKicker": "Chef d'équipe  ·  Python  ·  FastAPI",
+          "description": "Application web qui génère des cartes d'identité en masse, pour ne plus concevoir chaque carte à la main dans Canva ou d'autres logiciels. Elle a déjà généré des milliers de cartes. J'ai dirigé l'équipe qui l'a développée et écrit une partie du code. Le logiciel appartient à TITANS, une société de logiciels.",
+          "cvKicker": "TITANS  ·  Chef d'équipe  ·  Python  ·  FastAPI",
           "cvTitle": "Générateur intelligent de cartes d'identité",
           "cvBullets": [
             "Direction de l'équipe qui a développé une application web générant des cartes d'identité en masse, au lieu de les concevoir une à une dans Canva.",
@@ -284,8 +284,8 @@
           ]
         },
         "es": {
-          "description": "Aplicación web que genera carnés de identificación en masa, para no diseñar cada uno a mano en Canva u otro software. Ya ha generado miles de carnés. Dirigí el equipo que la desarrolló y escribí parte del código.",
-          "cvKicker": "Líder de equipo  ·  Python  ·  FastAPI",
+          "description": "Aplicación web que genera carnés de identificación en masa, para no diseñar cada uno a mano en Canva u otro software. Ya ha generado miles de carnés. Dirigí el equipo que la desarrolló y escribí parte del código. El software es propiedad de TITANS, una empresa de software.",
+          "cvKicker": "TITANS  ·  Líder de equipo  ·  Python  ·  FastAPI",
           "cvTitle": "Generador inteligente de carnés",
           "cvBullets": [
             "Dirigí el equipo que creó una aplicación web para generar carnés en masa en lugar de diseñarlos uno a uno en Canva.",
@@ -293,8 +293,8 @@
           ]
         },
         "pt": {
-          "description": "Aplicação web que gera crachás de identificação em massa, para não desenhar cada um à mão no Canva ou noutro software. Já gerou milhares de crachás. Liderei a equipa que a desenvolveu e escrevi parte do código.",
-          "cvKicker": "Líder de equipa  ·  Python  ·  FastAPI",
+          "description": "Aplicação web que gera crachás de identificação em massa, para não desenhar cada um à mão no Canva ou noutro software. Já gerou milhares de crachás. Liderei a equipa que a desenvolveu e escrevi parte do código. O software pertence à TITANS, uma empresa de software.",
+          "cvKicker": "TITANS  ·  Líder de equipa  ·  Python  ·  FastAPI",
           "cvTitle": "Gerador inteligente de crachás",
           "cvBullets": [
             "Liderei a equipa que criou uma aplicação web para gerar crachás em massa em vez de os desenhar um a um no Canva.",
@@ -302,8 +302,8 @@
           ]
         },
         "de": {
-          "description": "Web-App, die Ausweiskarten in großer Zahl erzeugt, sodass niemand mehr jede Karte einzeln in Canva oder anderer Software gestalten muss. Sie hat bereits Tausende Ausweise erzeugt. Ich habe das Team geleitet und einen Teil des Codes geschrieben.",
-          "cvKicker": "Teamleiter  ·  Python  ·  FastAPI",
+          "description": "Web-App, die Ausweiskarten in großer Zahl erzeugt, sodass niemand mehr jede Karte einzeln in Canva oder anderer Software gestalten muss. Sie hat bereits Tausende Ausweise erzeugt. Ich habe das Team geleitet und einen Teil des Codes geschrieben. Die Software gehört TITANS, einem Softwareunternehmen.",
+          "cvKicker": "TITANS  ·  Teamleiter  ·  Python  ·  FastAPI",
           "cvTitle": "Intelligenter Ausweisgenerator",
           "cvBullets": [
             "Leitung des Teams, das eine Web-App zur Massenerstellung von Ausweisen entwickelte, statt jeden einzeln in Canva zu gestalten.",
@@ -311,8 +311,8 @@
           ]
         },
         "ar": {
-          "description": "تطبيق ويب يُنشئ بطاقات الهوية بأعداد كبيرة، بدلًا من تصميم كل بطاقة يدويًا في Canva أو برامج أخرى. أنشأ آلاف البطاقات حتى الآن. قُدتُ الفريق الذي بناه وكتبتُ جزءًا من الشيفرة.",
-          "cvKicker": "قائد فريق  ·  Python  ·  FastAPI",
+          "description": "تطبيق ويب يُنشئ بطاقات الهوية بأعداد كبيرة، بدلًا من تصميم كل بطاقة يدويًا في Canva أو برامج أخرى. أنشأ آلاف البطاقات حتى الآن. قُدتُ الفريق الذي بناه وكتبتُ جزءًا من الشيفرة. البرنامج مملوك لشركة TITANS للبرمجيات.",
+          "cvKicker": "TITANS  ·  قائد فريق  ·  Python  ·  FastAPI",
           "cvTitle": "مولّد بطاقات الهوية الذكي",
           "cvBullets": [
             "قُدتُ الفريق الذي بنى تطبيق ويب لإنشاء بطاقات الهوية بأعداد كبيرة بدلًا من تصميم كل بطاقة يدويًا في Canva.",
@@ -320,8 +320,8 @@
           ]
         },
         "zh": {
-          "description": "批量生成证件卡的网页应用，无需再用 Canva 等软件逐张手工设计。已生成数千张证件卡。我带领团队开发了它，并编写了部分代码。",
-          "cvKicker": "团队负责人  ·  Python  ·  FastAPI",
+          "description": "批量生成证件卡的网页应用，无需再用 Canva 等软件逐张手工设计。已生成数千张证件卡。我带领团队开发了它，并编写了部分代码。该软件归软件公司 TITANS 所有。",
+          "cvKicker": "TITANS  ·  团队负责人  ·  Python  ·  FastAPI",
           "cvTitle": "智能证件卡生成器",
           "cvBullets": [
             "带领团队开发批量生成证件卡的网页应用，取代在 Canva 中逐张手工设计。",
@@ -329,8 +329,8 @@
           ]
         },
         "ja": {
-          "description": "IDカードを一括生成するWebアプリ。Canvaなどで1枚ずつ手作業でデザインする必要がなくなりました。これまでに数千枚のIDカードを生成。開発チームを率い、コードの一部も書きました。",
-          "cvKicker": "チームリーダー  ·  Python  ·  FastAPI",
+          "description": "IDカードを一括生成するWebアプリ。Canvaなどで1枚ずつ手作業でデザインする必要がなくなりました。これまでに数千枚のIDカードを生成。開発チームを率い、コードの一部も書きました。このソフトウェアはソフトウェア会社TITANSが所有しています。",
+          "cvKicker": "TITANS  ·  チームリーダー  ·  Python  ·  FastAPI",
           "cvTitle": "インテリジェントIDカード生成システム",
           "cvBullets": [
             "Canvaで1枚ずつ作る代わりにIDカードを一括生成するWebアプリの開発チームを率いた。",
@@ -338,8 +338,8 @@
           ]
         },
         "ko": {
-          "description": "ID 카드를 대량으로 생성하는 웹 앱으로, Canva 등에서 카드를 한 장씩 직접 디자인할 필요가 없습니다. 지금까지 수천 장의 ID 카드를 생성했습니다. 개발 팀을 이끌고 코드 일부도 작성했습니다.",
-          "cvKicker": "팀 리더  ·  Python  ·  FastAPI",
+          "description": "ID 카드를 대량으로 생성하는 웹 앱으로, Canva 등에서 카드를 한 장씩 직접 디자인할 필요가 없습니다. 지금까지 수천 장의 ID 카드를 생성했습니다. 개발 팀을 이끌고 코드 일부도 작성했습니다. 이 소프트웨어는 소프트웨어 회사 TITANS가 소유하고 있습니다.",
+          "cvKicker": "TITANS  ·  팀 리더  ·  Python  ·  FastAPI",
           "cvTitle": "지능형 ID 카드 생성기",
           "cvBullets": [
             "Canva에서 한 장씩 만드는 대신 ID 카드를 대량 생성하는 웹 앱 개발 팀을 이끌었습니다.",
@@ -347,8 +347,8 @@
           ]
         },
         "hi": {
-          "description": "वेब ऐप जो ID कार्ड बड़ी संख्या में बनाता है, ताकि हर कार्ड Canva या दूसरे सॉफ़्टवेयर में हाथ से डिज़ाइन न करना पड़े। यह अब तक हज़ारों ID कार्ड बना चुका है। इसे बनाने वाली टीम का नेतृत्व मैंने किया और कोड का एक हिस्सा भी लिखा।",
-          "cvKicker": "टीम लीड  ·  Python  ·  FastAPI",
+          "description": "वेब ऐप जो ID कार्ड बड़ी संख्या में बनाता है, ताकि हर कार्ड Canva या दूसरे सॉफ़्टवेयर में हाथ से डिज़ाइन न करना पड़े। यह अब तक हज़ारों ID कार्ड बना चुका है। इसे बनाने वाली टीम का नेतृत्व मैंने किया और कोड का एक हिस्सा भी लिखा। यह सॉफ़्टवेयर TITANS नाम की सॉफ़्टवेयर कंपनी का है।",
+          "cvKicker": "TITANS  ·  टीम लीड  ·  Python  ·  FastAPI",
           "cvTitle": "इंटेलिजेंट ID कार्ड जनरेटर",
           "cvBullets": [
             "उस टीम का नेतृत्व किया जिसने Canva में एक-एक कार्ड बनाने की जगह ID कार्ड बड़ी संख्या में बनाने वाला वेब ऐप बनाया।",
