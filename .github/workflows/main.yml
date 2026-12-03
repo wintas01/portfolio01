@@ -40,7 +40,7 @@ jobs:
           CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable)" timeout 180 python scripts/cv/generate_cv_translations.py
       - run: pnpm --filter @workspace/portfolio run build
         env:
-          BASE_PATH: /portfolio01/
+          BASE_PATH: /
           VITE_CV_VERSION: ${{ github.sha }}
           VITE_GITHUB_CONTRIBUTIONS_API_URL: ${{ vars.PORTFOLIO_API_BASE_URL }}
       # Link preview (what WhatsApp, Facebook, LinkedIn and X show when the site
@@ -51,7 +51,7 @@ jobs:
         timeout-minutes: 4
         run: |
           pip install --quiet --timeout 30 playwright
-          CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable)" timeout 120 python scripts/og/make_preview.py artifacts/portfolio/dist/public https://wintas01.github.io/portfolio01/ ${{ github.sha }}
+          CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable)" timeout 120 python scripts/og/make_preview.py artifacts/portfolio/dist/public https://wintas.online/ ${{ github.sha }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: artifacts/portfolio/dist/public

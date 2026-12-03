@@ -34,15 +34,20 @@ def main() -> int:
         print(f"No index.html in {site_dir}; skipping preview image.")
         return 1
 
-    # The site is built for the /portfolio01/ path, so serve it under that name.
+    # Serve the site under the same path it is built for: "/" on its own
+    # domain, or a sub-path such as /portfolio01/ on github.io.
     base = "/" + site_url.split("://", 1)[-1].split("/", 1)[-1]
     root = tempfile.mkdtemp()
-    os.symlink(os.path.abspath(site_dir), os.path.join(root, base.strip("/")))
+    if base.strip("/"):
+        os.symlink(os.path.abspath(site_dir), os.path.join(root, base.strip("/")))
+    else:
+        os.symlink(os.path.abspath(site_dir), os.path.join(root, "site"))
+        root_site = os.path.join(root, "site")
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *args):
             pass
 
-    handler = functools.partial(Quiet, directory=root)
+    handler = functools.partial(Quiet, directory=root if base.strip("/") else root_site)
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     local = f"http://127.0.0.1:{server.server_address[1]}{base}?lang=en"
