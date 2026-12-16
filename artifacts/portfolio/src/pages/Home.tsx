@@ -743,7 +743,7 @@ export default function Home() {
 
             {/* Dribbble */}
             <a
-              href="https://dribbble.com/nnanna-okechukwu"
+              href="https://dribbble.com/wintas"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-4 group w-fit"
@@ -762,7 +762,7 @@ export default function Home() {
                   Dribbble
                 </p>
                 <p className="text-base sm:text-lg font-semibold group-hover:text-muted-foreground transition-colors">
-                  @nnanna-okechukwu
+                  @wintas
                 </p>
               </div>
             </a>
