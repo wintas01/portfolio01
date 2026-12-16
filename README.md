@@ -80,7 +80,7 @@ pnpm dev
 - 📺 YouTube: [WINTAS BLOG](https://youtube.com/@WintasBlog)
 - 💬 Telegram: [WINTAS BLOG](https://t.me/WintasBlog)
 - 🐦 X (Twitter): [@wintas01](https://x.com/wintas01)
-- 🎨 Dribbble: [nnanna-okechukwu](https://dribbble.com/nnanna-okechukwu)
+- 🎨 Dribbble: [wintas](https://dribbble.com/wintas)
 - 🛒 OJ Sub VTU: [ojsub.com](#)
 
 ---
