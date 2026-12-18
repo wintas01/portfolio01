@@ -806,15 +806,22 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-[#1a1a1a] text-white pt-10 sm:pt-14 pb-6 sm:pb-10 px-5 sm:px-8 overflow-hidden">
         <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-start pb-8 sm:pb-10 border-b border-white/10">
-          <a href="#home" aria-label="WINTAS" className="flex-shrink-0">
+          <a
+            href="#home"
+            aria-label="WINTAS"
+            className="flex flex-col items-center sm:items-start gap-4 flex-shrink-0"
+          >
             <img
               src={`${import.meta.env.BASE_URL}logo-mark-white.png`}
-              alt="WINTAS"
+              alt=""
               width={48}
               height={48}
               loading="lazy"
               className="w-11 h-11 sm:w-12 sm:h-12"
             />
+            <span className="footer-brand font-mono text-xs sm:text-sm uppercase text-white/85">
+              <span dir="ltr">WINTAS</span> · {t.meta.title.split("|")[1]?.trim()}
+            </span>
           </a>
           <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 sm:gap-6 text-xs sm:text-sm text-white/60">
             {navLinks.map((link) => (

@@ -405,3 +405,11 @@ html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3 { letter-spacing: 0; 
     transition: none;
   }
 }
+
+/* Footer brand line ("WINTAS · …"): spaced capitals in a typewriter font, like
+   a label. Arabic and Hindi letters join up, and a fixed-width font or wide
+   spacing pulls them apart, so those two use the normal font with no spacing. */
+.footer-brand { letter-spacing: 0.1em; }
+@media (min-width: 640px) { .footer-brand { letter-spacing: 0.14em; } }
+html[lang="ar"] .footer-brand,
+html[lang="hi"] .footer-brand { letter-spacing: 0; font-family: var(--app-font-sans); }
