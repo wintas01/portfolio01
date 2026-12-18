@@ -21,10 +21,11 @@
     <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png?v=3" />
     <link rel="manifest" href="%BASE_URL%site.webmanifest" />
     <meta name="theme-color" content="#0B0B0C" />
-    <!-- Intro video (loading screen). Shown only when JavaScript runs and the
-         visitor has not asked their device to reduce motion. -->
+    <!-- Intro (loading screen): the logo is painted in with ink, its brush circle
+         sweeps round, then WINTAS appears and the site fades in. Shown once per
+         visit, only when JavaScript runs and the visitor has not asked their
+         device to reduce motion. -->
     <script>
-      // Shown once per visit (browser tab session), not again on reloads.
       try {
         var introSeen = false;
         try { introSeen = sessionStorage.getItem("wintas-intro-seen") === "1"; } catch (e) {}
@@ -34,45 +35,71 @@
         }
       } catch (e) {}
     </script>
+    <link rel="preload" as="image" href="%BASE_URL%intro-char.png" />
+    <link rel="preload" as="image" href="%BASE_URL%intro-ring.png" />
     <style>
+      @property --intro-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
       #intro { display: none; }
       html.intro-on, html.intro-on body { overflow: hidden; }
       html.intro-on #intro {
-        position: fixed; inset: 0; z-index: 2147483647; display: flex; overflow: hidden;
-        align-items: center; justify-content: center; background: #fff;
+        position: fixed; inset: 0; z-index: 2147483647; display: flex;
+        align-items: center; justify-content: center; background: #0b0b0c;
         transition: opacity 0.7s ease;
       }
       #intro.intro-done { opacity: 0; pointer-events: none; }
-      /* Size the 1920x1080 intro to the screen: the final W + INTAS lockup is
-         46% of the video's width, so 185vw makes it ~86% of a phone's width;
-         178vh lets it fill a laptop or desktop exactly. Whatever the video does
-         not cover takes the video's own edge colours (script below), so the
-         white -> black -> white changes fill the whole screen on every device. */
-      #intro video {
-        flex: none; max-width: none; max-height: none; height: auto;
-        width: min(185vw, 178vh);
+      #intro .lock { display: flex; align-items: center; gap: min(3.2vw, 4.5vh); }
+      #intro .mark { position: relative; width: min(30vw, 30vh); aspect-ratio: 1; flex: none; }
+      #intro .mark img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+      #intro .word {
+        font: 800 min(9vw, 10vh)/1 Inter, system-ui, sans-serif; color: #fff;
+        letter-spacing: 0.16em; margin-right: -0.16em; opacity: 0; white-space: nowrap;
       }
-      @supports (height: 100dvh) {
-        #intro video { width: min(185vw, 178dvh); }
+      /* the character is wiped in diagonally while it comes into focus */
+      #intro .char {
+        -webkit-mask: linear-gradient(120deg, #000 40%, transparent 60%) 100% 100% / 300% 300% no-repeat;
+        mask: linear-gradient(120deg, #000 40%, transparent 60%) 100% 100% / 300% 300% no-repeat;
+      }
+      #intro.go .char { animation: introChar 1.05s cubic-bezier(.3,.7,.2,1) .15s forwards; }
+      @keyframes introChar {
+        0% { opacity: 1; -webkit-mask-position: 100% 100%; mask-position: 100% 100%; filter: blur(5px); transform: scale(1.06); }
+        100% { opacity: 1; -webkit-mask-position: 0 0; mask-position: 0 0; filter: blur(0); transform: scale(1); }
+      }
+      /* the brush circle is drawn round like a clock hand */
+      #intro .ring {
+        -webkit-mask: conic-gradient(from -90deg, #000 var(--intro-a), transparent 0);
+        mask: conic-gradient(from -90deg, #000 var(--intro-a), transparent 0);
+      }
+      #intro.go .ring { animation: introRing 1s cubic-bezier(.5,0,.2,1) .75s forwards; }
+      @keyframes introRing { 0% { opacity: 1; --intro-a: 0deg; } 100% { opacity: 1; --intro-a: 360deg; } }
+      /* browsers that cannot animate the sweep just fade the circle in */
+      #intro.no-sweep .ring { -webkit-mask: none; mask: none; }
+      #intro.go.no-sweep .ring { animation: introFade .8s ease .75s forwards; }
+      @keyframes introFade { to { opacity: 1; } }
+      #intro.go .word { animation: introWord .7s ease 1.55s forwards; }
+      @keyframes introWord {
+        0% { opacity: 0; letter-spacing: 0.55em; margin-right: -0.55em; filter: blur(6px); }
+        100% { opacity: 1; letter-spacing: 0.16em; margin-right: -0.16em; filter: blur(0); }
       }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="intro">
-      <video id="intro-video" muted playsinline autoplay preload="auto" disablepictureinpicture
-        aria-hidden="true" tabindex="-1">
-        <source src="%BASE_URL%intro.mp4" type="video/mp4" />
-      </video>
+    <div id="intro" aria-hidden="true">
+      <div class="lock">
+        <div class="mark">
+          <img class="char" src="%BASE_URL%intro-char.png" alt="" />
+          <img class="ring" src="%BASE_URL%intro-ring.png" alt="" />
+        </div>
+        <div class="word">WINTAS</div>
+      </div>
     </div>
     <script>
       (function () {
         var html = document.documentElement;
         var intro = document.getElementById("intro");
         if (!html.classList.contains("intro-on")) { intro.remove(); return; }
-        var video = document.getElementById("intro-video");
 
         var finished = false;
         function finish() {
@@ -80,41 +107,32 @@
           finished = true;
           intro.classList.add("intro-done");
           html.classList.remove("intro-on");
-          setTimeout(function () { try { video.pause(); } catch (e) {} intro.remove(); }, 750);
+          setTimeout(function () { intro.remove(); }, 750);
         }
-        video.muted = true; // belt and braces: the file has no sound track either
+        var supportsSweep = !!(window.CSS && CSS.registerProperty);
+        if (!supportsSweep) intro.classList.add("no-sweep");
 
-        // Paint the area around the video with the colours at the video's top
-        // and bottom edges, every frame, so it always looks full-screen.
-        var probe = document.createElement("canvas");
-        probe.width = 1; probe.height = 2;
-        var pctx = probe.getContext("2d", { willReadFrequently: true });
-        (function syncEdges() {
-          if (finished) return;
-          if (video.readyState >= 2 && video.videoWidth) {
-            try {
-              var vw = video.videoWidth, vh = video.videoHeight;
-              pctx.drawImage(video, vw / 2 - 2, 1, 4, 4, 0, 0, 1, 1);
-              pctx.drawImage(video, vw / 2 - 2, vh - 5, 4, 4, 0, 1, 1, 1);
-              var px = pctx.getImageData(0, 0, 1, 2).data;
-              intro.style.background = "linear-gradient(to bottom, rgb(" + px[0] + "," + px[1] + "," + px[2] +
-                ") 50%, rgb(" + px[4] + "," + px[5] + "," + px[6] + ") 50%)";
-            } catch (e) {}
-          }
-          requestAnimationFrame(syncEdges);
-        })();
-        video.addEventListener("ended", finish);
-        video.addEventListener("error", finish, true);
+        // Start once both logo pieces are ready (they are preloaded, so this is
+        // almost instant). If they are slow, skip the intro rather than make
+        // the visitor wait on a black screen.
+        var imgs = intro.querySelectorAll("img");
+        var ready = 0, started = false;
+        function start() {
+          if (started || finished) return;
+          started = true;
+          intro.classList.add("go");
+          setTimeout(finish, 2750); // painted 0-1.2s, circle 0.75-1.75s, WINTAS 1.55-2.25s, short hold
+        }
+        function loaded() { if (++ready >= imgs.length) start(); }
+        for (var i = 0; i < imgs.length; i++) {
+          if (imgs[i].complete && imgs[i].naturalWidth) loaded();
+          else { imgs[i].addEventListener("load", loaded); imgs[i].addEventListener("error", finish); }
+        }
+        setTimeout(function () { if (!started) finish(); }, 1500);
+        // Visitors can skip it.
+        intro.addEventListener("click", finish);
         document.addEventListener("keydown", function (e) { if (e.key === "Escape") finish(); });
-        // If the video cannot start (e.g. autoplay blocked in battery saver), do not trap the visitor.
-        // Judge by the playhead, not by events: some mobile browsers skip "playing".
-        setTimeout(function () {
-          var moving = !video.paused && video.currentTime > 0;
-          if (!moving) finish();
-        }, 2500);
-        setTimeout(finish, 9000); // hard limit
-        var p = video.play && video.play();
-        if (p && p.catch) p.catch(function () { finish(); });
+        setTimeout(finish, 6000); // hard limit
       })();
     </script>
     <div id="root"></div>
