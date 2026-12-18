@@ -20,6 +20,7 @@ import GitHubShowcase from "@/components/GitHubShowcase";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import VenomButton from "@/components/VenomButton";
 import ToolsMarquee from "@/components/ToolsMarquee";
+import DotWordmark from "@/components/DotWordmark";
 import CursorCTA from "@/components/CursorCTA";
 import Testimonials, { type Testimonial } from "@/components/Testimonials";
 import { useI18n } from "@/i18n";
@@ -232,9 +233,15 @@ export default function Home() {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/40">
         <div className="max-w-[1400px] mx-auto px-5 max-[359px]:px-3 sm:px-8 py-4 flex items-center justify-between">
-          <div dir="ltr" className="font-bold text-lg max-[359px]:text-base sm:text-xl tracking-tight">
-            WINTAS.
-          </div>
+          <a href="#home" aria-label="WINTAS" className="flex-shrink-0">
+            <img
+              src={`${import.meta.env.BASE_URL}logo-mark.png`}
+              alt="WINTAS"
+              width={44}
+              height={44}
+              className="w-9 h-9 max-[359px]:w-8 max-[359px]:h-8 sm:w-11 sm:h-11"
+            />
+          </a>
 
           <div className="hidden md:flex items-center gap-8 font-medium text-sm">
             {navLinks.map((link) => (
@@ -797,26 +804,34 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="py-6 sm:py-8 px-5 sm:px-8 border-t border-border">
-        <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-start">
-          <div dir="ltr" className="font-bold tracking-tight text-lg sm:text-xl">
-            WINTAS.
-          </div>
-          <div className="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm text-muted-foreground">
+      <footer className="bg-[#1a1a1a] text-white pt-10 sm:pt-14 pb-6 sm:pb-10 px-5 sm:px-8 overflow-hidden">
+        <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-start pb-8 sm:pb-10 border-b border-white/10">
+          <a href="#home" aria-label="WINTAS" className="flex-shrink-0">
+            <img
+              src={`${import.meta.env.BASE_URL}logo-mark-white.png`}
+              alt="WINTAS"
+              width={48}
+              height={48}
+              loading="lazy"
+              className="w-11 h-11 sm:w-12 sm:h-12"
+            />
+          </a>
+          <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 sm:gap-6 text-xs sm:text-sm text-white/60">
             {navLinks.map((link) => (
               <a
                 key={link}
                 href={`#${link}`}
-                className="hover:text-foreground transition-colors"
+                className="hover:text-white transition-colors"
               >
                 {t.nav[link]}
               </a>
             ))}
           </div>
-          <div className="text-xs sm:text-sm text-muted-foreground">
+          <div className="text-xs sm:text-sm text-white/60">
             © {new Date().getFullYear()} WINTAS · Nnanna Okechukwu. {t.footer.rights}
           </div>
         </div>
+        <DotWordmark className="max-w-[1400px] mx-auto mt-8 sm:mt-12" />
       </footer>
       <CursorCTA href={whatsappHref} label={t.nav.letsTalk} />
     </div>
