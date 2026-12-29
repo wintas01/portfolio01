@@ -218,7 +218,7 @@ def build_html(lang: str, t: dict, photo: str) -> str:
   .page-bottom {{ height: 26pt; }}
   .objective {{ position: relative; padding-inline-start: 18pt; font-size: 9pt; line-height: 13pt; color: #111; }}
   .objective::before {{ content: ""; position: absolute; inset-inline-start: 0; top: -2pt; bottom: -2pt; width: 6pt; background: #CDE600; }}
-  .cols {{ display: flex; gap: 22pt; margin-top: 24pt; }}
+  .cols {{ display: flex; gap: 22pt; margin-top: 18pt; }}
   .left {{ width: 133pt; flex: none; }}
   .right {{ width: 348pt; flex: none; }}
   h2 {{ font-size: 12pt; font-weight: 700; letter-spacing: 2.2pt; text-transform: uppercase; color: #111; margin-bottom: 9pt; line-height: 1.15; }}
@@ -236,7 +236,7 @@ def build_html(lang: str, t: dict, photo: str) -> str:
   .uni {{ display: flex; gap: 6pt; margin-top: 5pt; align-items: flex-start; }}
   .uni img {{ width: 24pt; height: 24pt; object-fit: contain; flex: none; }}
   .uni span {{ font-size: 8pt; line-height: 10.5pt; color: #6B6B6B; }}
-  .project {{ margin-bottom: 8pt; break-inside: avoid; }}
+  .project {{ margin-bottom: 6pt; break-inside: avoid; }}
   .footer {{ break-inside: avoid; }}
   .project-head {{ display: flex; gap: 8pt; align-items: center; margin-bottom: 3pt; }}
   .logo {{ width: 22pt; height: 22pt; object-fit: contain; flex: none; }}
