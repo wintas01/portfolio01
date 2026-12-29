@@ -368,7 +368,7 @@
       "id": "zipmart",
       "title": "ZipMart.ng",
       "onWebsite": true,
-      "onCV": false,
+      "onCV": true,
       "badge": "uiDesign",
       "href": "https://zipmart.ng/",
       "preview": "project-previews/zipmart-mockup.png",
@@ -376,36 +376,93 @@
       "framed": true,
       "icon": "project-previews/zipmart-icon.png",
       "iconBorder": false,
+      "cvLinks": [
+        {
+          "label": "live",
+          "url": "zipmart.ng"
+        }
+      ],
+      "cvRank": 7,
       "text": {
         "en": {
-          "description": "An online multi-vendor marketplace where anyone can open their own shop for free, share a shop link, and answer buyers in one inbox. It has vendor storefronts, search, and product showcases. I designed the UI; the site was built by another developer."
+          "description": "An online multi-vendor marketplace where anyone can open their own shop for free, share a shop link, and answer buyers in one inbox. It has vendor storefronts, search, and product showcases. I designed the UI; the site was built by another developer.",
+          "cvKicker": "UI design  ·  Multi-vendor marketplace",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "Designed the UI of a marketplace where anyone opens a free shop and chats with buyers in one inbox; the site was built by another developer."
+          ]
         },
         "fr": {
-          "description": "Une place de marché en ligne multi-vendeurs où chacun peut ouvrir sa boutique gratuitement, partager le lien de sa boutique et répondre aux acheteurs dans une seule messagerie. Elle propose des vitrines de vendeurs, une recherche et des mises en avant de produits. J'ai conçu l'interface (UI) ; le site a été développé par un autre développeur."
+          "description": "Une place de marché en ligne multi-vendeurs où chacun peut ouvrir sa boutique gratuitement, partager le lien de sa boutique et répondre aux acheteurs dans une seule messagerie. Elle propose des vitrines de vendeurs, une recherche et des mises en avant de produits. J'ai conçu l'interface (UI) ; le site a été développé par un autre développeur.",
+          "cvKicker": "Design UI  ·  Place de marché multi-vendeurs",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "Conception de l'interface d'une place de marché où chacun ouvre une boutique gratuite et discute avec les acheteurs dans une seule messagerie ; site développé par un autre développeur."
+          ]
         },
         "es": {
-          "description": "Un marketplace en línea multivendedor donde cualquiera puede abrir su propia tienda gratis, compartir el enlace de su tienda y responder a los compradores en una sola bandeja de entrada. Tiene escaparates de vendedores, búsqueda y vitrinas de productos. Diseñé la interfaz (UI); el sitio lo desarrolló otro programador."
+          "description": "Un marketplace en línea multivendedor donde cualquiera puede abrir su propia tienda gratis, compartir el enlace de su tienda y responder a los compradores en una sola bandeja de entrada. Tiene escaparates de vendedores, búsqueda y vitrinas de productos. Diseñé la interfaz (UI); el sitio lo desarrolló otro programador.",
+          "cvKicker": "Diseño UI  ·  Marketplace multivendedor",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "Diseñé la interfaz de un marketplace donde cualquiera abre una tienda gratis y chatea con compradores en una sola bandeja; el sitio lo desarrolló otro programador."
+          ]
         },
         "pt": {
-          "description": "Um marketplace online com vários vendedores onde qualquer pessoa pode abrir a sua loja gratuitamente, partilhar o link da loja e responder aos compradores numa única caixa de entrada. Tem montras de vendedores, pesquisa e destaques de produtos. Desenhei a interface (UI); o site foi desenvolvido por outro programador."
+          "description": "Um marketplace online com vários vendedores onde qualquer pessoa pode abrir a sua loja gratuitamente, partilhar o link da loja e responder aos compradores numa única caixa de entrada. Tem montras de vendedores, pesquisa e destaques de produtos. Desenhei a interface (UI); o site foi desenvolvido por outro programador.",
+          "cvKicker": "Design de UI  ·  Marketplace multivendedor",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "Desenhei a interface de um marketplace onde qualquer pessoa abre uma loja grátis e fala com compradores numa só caixa de entrada; o site foi feito por outro programador."
+          ]
         },
         "de": {
-          "description": "Ein Online-Marktplatz für viele Händler, auf dem jeder kostenlos einen eigenen Shop eröffnen, den Shop-Link teilen und Käufern in einem einzigen Posteingang antworten kann. Mit Händler-Shopseiten, Suche und Produktpräsentationen. Ich habe das UI gestaltet; die Website wurde von einem anderen Entwickler gebaut."
+          "description": "Ein Online-Marktplatz für viele Händler, auf dem jeder kostenlos einen eigenen Shop eröffnen, den Shop-Link teilen und Käufern in einem einzigen Posteingang antworten kann. Mit Händler-Shopseiten, Suche und Produktpräsentationen. Ich habe das UI gestaltet; die Website wurde von einem anderen Entwickler gebaut.",
+          "cvKicker": "UI-Design  ·  Multi-Vendor-Marktplatz",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "UI eines Marktplatzes gestaltet, auf dem jeder kostenlos einen Shop eröffnet und mit Käufern in einem Posteingang chattet; die Website hat ein anderer Entwickler gebaut."
+          ]
         },
         "ar": {
-          "description": "سوق إلكتروني متعدد البائعين يتيح لأي شخص فتح متجره الخاص مجانًا، ومشاركة رابط المتجر، والرد على المشترين في صندوق رسائل واحد. يضم واجهات متاجر للبائعين وبحثًا وعروضًا للمنتجات. صمّمتُ واجهة المستخدم (UI)، وقام مطوّر آخر ببناء الموقع."
+          "description": "سوق إلكتروني متعدد البائعين يتيح لأي شخص فتح متجره الخاص مجانًا، ومشاركة رابط المتجر، والرد على المشترين في صندوق رسائل واحد. يضم واجهات متاجر للبائعين وبحثًا وعروضًا للمنتجات. صمّمتُ واجهة المستخدم (UI)، وقام مطوّر آخر ببناء الموقع.",
+          "cvKicker": "تصميم الواجهة  ·  سوق متعدد البائعين",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "صمّمتُ واجهة سوق إلكتروني يفتح فيه أي شخص متجرًا مجانيًا ويتواصل مع المشترين في صندوق رسائل واحد؛ وبنى الموقعَ مطوّر آخر."
+          ]
         },
         "zh": {
-          "description": "一个多商家在线市场，任何人都可以免费开设自己的店铺、分享店铺链接，并在同一个收件箱中回复买家。它包含商家店面、搜索和商品展示。我负责 UI 设计，网站由另一位开发者构建。"
+          "description": "一个多商家在线市场，任何人都可以免费开设自己的店铺、分享店铺链接，并在同一个收件箱中回复买家。它包含商家店面、搜索和商品展示。我负责 UI 设计，网站由另一位开发者构建。",
+          "cvKicker": "UI 设计  ·  多商家市场",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "为一个多商家市场设计 UI：任何人都能免费开店，并在同一收件箱与买家沟通；网站由另一位开发者构建。"
+          ]
         },
         "ja": {
-          "description": "誰でも無料で自分のショップを開き、ショップのリンクを共有し、ひとつの受信箱で購入者に返信できる、マルチベンダー型のオンラインマーケットプレイスです。出店者ストアページ、検索、商品ショーケースを備えています。私は UI デザインを担当し、サイトの開発は別の開発者が行いました。"
+          "description": "誰でも無料で自分のショップを開き、ショップのリンクを共有し、ひとつの受信箱で購入者に返信できる、マルチベンダー型のオンラインマーケットプレイスです。出店者ストアページ、検索、商品ショーケースを備えています。私は UI デザインを担当し、サイトの開発は別の開発者が行いました。",
+          "cvKicker": "UI デザイン  ·  マルチベンダー型マーケット",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "誰でも無料で出店し、ひとつの受信箱で購入者とやり取りできるマーケットの UI をデザイン。サイト開発は別の開発者が担当。"
+          ]
         },
         "ko": {
-          "description": "누구나 무료로 자신의 상점을 열고, 상점 링크를 공유하고, 하나의 받은편지함에서 구매자에게 답할 수 있는 다중 판매자 온라인 마켓플레이스입니다. 판매자 스토어, 검색, 상품 쇼케이스를 갖추고 있습니다. 저는 UI 디자인을 맡았고, 사이트 개발은 다른 개발자가 했습니다."
+          "description": "누구나 무료로 자신의 상점을 열고, 상점 링크를 공유하고, 하나의 받은편지함에서 구매자에게 답할 수 있는 다중 판매자 온라인 마켓플레이스입니다. 판매자 스토어, 검색, 상품 쇼케이스를 갖추고 있습니다. 저는 UI 디자인을 맡았고, 사이트 개발은 다른 개발자가 했습니다.",
+          "cvKicker": "UI 디자인  ·  다중 판매자 마켓플레이스",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "누구나 무료로 상점을 열고 하나의 받은편지함에서 구매자와 대화하는 마켓플레이스의 UI를 디자인; 사이트 개발은 다른 개발자가 담당."
+          ]
         },
         "hi": {
-          "description": "एक ऑनलाइन मल्टी-वेंडर मार्केटप्लेस, जहाँ कोई भी मुफ़्त में अपनी दुकान खोल सकता है, दुकान का लिंक शेयर कर सकता है और एक ही इनबॉक्स में खरीदारों को जवाब दे सकता है। इसमें विक्रेता स्टोरफ़्रंट, सर्च और प्रोडक्ट शोकेस हैं। मैंने इसका UI डिज़ाइन किया; वेबसाइट किसी दूसरे डेवलपर ने बनाई।"
+          "description": "एक ऑनलाइन मल्टी-वेंडर मार्केटप्लेस, जहाँ कोई भी मुफ़्त में अपनी दुकान खोल सकता है, दुकान का लिंक शेयर कर सकता है और एक ही इनबॉक्स में खरीदारों को जवाब दे सकता है। इसमें विक्रेता स्टोरफ़्रंट, सर्च और प्रोडक्ट शोकेस हैं। मैंने इसका UI डिज़ाइन किया; वेबसाइट किसी दूसरे डेवलपर ने बनाई।",
+          "cvKicker": "UI डिज़ाइन  ·  मल्टी-वेंडर मार्केटप्लेस",
+          "cvTitle": "ZipMart.ng",
+          "cvBullets": [
+            "ऐसे मार्केटप्लेस का UI डिज़ाइन किया जहाँ कोई भी मुफ़्त दुकान खोलकर एक ही इनबॉक्स में खरीदारों से बात करता है; वेबसाइट दूसरे डेवलपर ने बनाई।"
+          ]
         }
       },
       "stack": [
@@ -856,7 +913,7 @@
       "id": "portfolio-website",
       "title": "Portfolio Website",
       "onWebsite": false,
-      "onCV": true,
+      "onCV": false,
       "icon": "favicon.png",
       "cvLinks": [
         {
@@ -868,7 +925,7 @@
           "url": "github.com/wintas01/portfolio01"
         }
       ],
-      "cvRank": 7,
+      "cvRank": 8,
       "text": {
         "en": {
           "cvKicker": "TypeScript",
