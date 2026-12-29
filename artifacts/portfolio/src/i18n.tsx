@@ -113,6 +113,7 @@ const en = {
     comingSoon: "Coming Soon",
     viewCode: "View Code",
     templateBadge: "Portfolio template",
+    uiDesignBadge: "UI design",
     previewAlt: (title: string) => `Preview of ${title}`,
   },
   contact: {
@@ -226,6 +227,7 @@ const fr: Dictionary = {
     comingSoon: "Bientôt disponible",
     viewCode: "Voir le code",
     templateBadge: "Modèle de portfolio",
+    uiDesignBadge: "Design UI",
     previewAlt: (title: string) => `Aperçu de ${title}`,
   },
   contact: {
@@ -337,6 +339,7 @@ const es: Dictionary = {
     comingSoon: "Próximamente",
     viewCode: "Ver código",
     templateBadge: "Plantilla de portafolio",
+    uiDesignBadge: "Diseño UI",
     previewAlt: (title: string) => `Vista previa de ${title}`,
   },
   contact: {
@@ -448,6 +451,7 @@ const pt: Dictionary = {
     comingSoon: "Em breve",
     viewCode: "Ver código",
     templateBadge: "Template de portfólio",
+    uiDesignBadge: "Design de UI",
     previewAlt: (title: string) => `Prévia de ${title}`,
   },
   contact: {
@@ -559,6 +563,7 @@ const de: Dictionary = {
     comingSoon: "Demnächst",
     viewCode: "Code ansehen",
     templateBadge: "Portfolio-Vorlage",
+    uiDesignBadge: "UI-Design",
     previewAlt: (title: string) => `Vorschau von ${title}`,
   },
   contact: {
@@ -670,6 +675,7 @@ const ar: Dictionary = {
     comingSoon: "قريبًا",
     viewCode: "عرض الكود",
     templateBadge: "قالب معرض أعمال",
+    uiDesignBadge: "تصميم الواجهة",
     previewAlt: (title: string) => `معاينة ${title}`,
   },
   contact: {
@@ -779,6 +785,7 @@ const zh: Dictionary = {
     comingSoon: "即将推出",
     viewCode: "查看代码",
     templateBadge: "作品集模板",
+    uiDesignBadge: "UI 设计",
     previewAlt: (title: string) => `${title} 预览`,
   },
   contact: {
@@ -888,6 +895,7 @@ const ja: Dictionary = {
     comingSoon: "近日公開",
     viewCode: "コードを見る",
     templateBadge: "ポートフォリオテンプレート",
+    uiDesignBadge: "UIデザイン",
     previewAlt: (title: string) => `${title}のプレビュー`,
   },
   contact: {
@@ -997,6 +1005,7 @@ const ko: Dictionary = {
     comingSoon: "출시 예정",
     viewCode: "코드 보기",
     templateBadge: "포트폴리오 템플릿",
+    uiDesignBadge: "UI 디자인",
     previewAlt: (title: string) => `${title} 미리보기`,
   },
   contact: {
@@ -1106,6 +1115,7 @@ const hi: Dictionary = {
     comingSoon: "जल्द आ रहा है",
     viewCode: "कोड देखें",
     templateBadge: "पोर्टफ़ोलियो टेम्पलेट",
+    uiDesignBadge: "UI डिज़ाइन",
     previewAlt: (title: string) => `${title} का प्रीव्यू`,
   },
   contact: {

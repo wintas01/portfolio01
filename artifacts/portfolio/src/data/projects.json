@@ -3,7 +3,8 @@
     "HOW TO ADD A PROJECT: copy one entry, give it a new id and fill in at least the English (en) text.",
     "It then appears on the website AND in every CV (rebuilt automatically when you push). Other languages fall back to English until translated.",
     "Images go in artifacts/portfolio/public/project-previews/. onCV:false keeps a project off the CV; onWebsite:false keeps it off the website.",
-    "cvRank (optional) orders the CV; projects without one go after the ranked ones, in this file's order. cvLinks label can be live, demo or source; use \"launching\" for not-yet-live."
+    "cvRank (optional) orders the CV; projects without one go after the ranked ones, in this file's order. cvLinks label can be live, demo or source; use \"launching\" for not-yet-live.",
+    "badge (optional) adds a label above the title: \"template\" for portfolio templates, \"uiDesign\" for projects where you only did the UI design."
   ],
   "projects": [
     {
@@ -361,6 +362,57 @@
         "FastAPI",
         "Bulk ID generation",
         "Team lead"
+      ]
+    },
+    {
+      "id": "zipmart",
+      "title": "ZipMart.ng",
+      "onWebsite": true,
+      "onCV": false,
+      "badge": "uiDesign",
+      "href": "https://zipmart.ng/",
+      "preview": "project-previews/zipmart-mockup.png",
+      "previewAlt": "ZipMart.ng marketplace homepage on a laptop mockup",
+      "framed": true,
+      "icon": "project-previews/zipmart-icon.png",
+      "iconBorder": false,
+      "text": {
+        "en": {
+          "description": "An online multi-vendor marketplace where anyone can open their own shop for free, share a shop link, and answer buyers in one inbox. It has vendor storefronts, search, and product showcases. I designed the UI; the site was built by another developer."
+        },
+        "fr": {
+          "description": "Une place de marché en ligne multi-vendeurs où chacun peut ouvrir sa boutique gratuitement, partager le lien de sa boutique et répondre aux acheteurs dans une seule messagerie. Elle propose des vitrines de vendeurs, une recherche et des mises en avant de produits. J'ai conçu l'interface (UI) ; le site a été développé par un autre développeur."
+        },
+        "es": {
+          "description": "Un marketplace en línea multivendedor donde cualquiera puede abrir su propia tienda gratis, compartir el enlace de su tienda y responder a los compradores en una sola bandeja de entrada. Tiene escaparates de vendedores, búsqueda y vitrinas de productos. Diseñé la interfaz (UI); el sitio lo desarrolló otro programador."
+        },
+        "pt": {
+          "description": "Um marketplace online com vários vendedores onde qualquer pessoa pode abrir a sua loja gratuitamente, partilhar o link da loja e responder aos compradores numa única caixa de entrada. Tem montras de vendedores, pesquisa e destaques de produtos. Desenhei a interface (UI); o site foi desenvolvido por outro programador."
+        },
+        "de": {
+          "description": "Ein Online-Marktplatz für viele Händler, auf dem jeder kostenlos einen eigenen Shop eröffnen, den Shop-Link teilen und Käufern in einem einzigen Posteingang antworten kann. Mit Händler-Shopseiten, Suche und Produktpräsentationen. Ich habe das UI gestaltet; die Website wurde von einem anderen Entwickler gebaut."
+        },
+        "ar": {
+          "description": "سوق إلكتروني متعدد البائعين يتيح لأي شخص فتح متجره الخاص مجانًا، ومشاركة رابط المتجر، والرد على المشترين في صندوق رسائل واحد. يضم واجهات متاجر للبائعين وبحثًا وعروضًا للمنتجات. صمّمتُ واجهة المستخدم (UI)، وقام مطوّر آخر ببناء الموقع."
+        },
+        "zh": {
+          "description": "一个多商家在线市场，任何人都可以免费开设自己的店铺、分享店铺链接，并在同一个收件箱中回复买家。它包含商家店面、搜索和商品展示。我负责 UI 设计，网站由另一位开发者构建。"
+        },
+        "ja": {
+          "description": "誰でも無料で自分のショップを開き、ショップのリンクを共有し、ひとつの受信箱で購入者に返信できる、マルチベンダー型のオンラインマーケットプレイスです。出店者ストアページ、検索、商品ショーケースを備えています。私は UI デザインを担当し、サイトの開発は別の開発者が行いました。"
+        },
+        "ko": {
+          "description": "누구나 무료로 자신의 상점을 열고, 상점 링크를 공유하고, 하나의 받은편지함에서 구매자에게 답할 수 있는 다중 판매자 온라인 마켓플레이스입니다. 판매자 스토어, 검색, 상품 쇼케이스를 갖추고 있습니다. 저는 UI 디자인을 맡았고, 사이트 개발은 다른 개발자가 했습니다."
+        },
+        "hi": {
+          "description": "एक ऑनलाइन मल्टी-वेंडर मार्केटप्लेस, जहाँ कोई भी मुफ़्त में अपनी दुकान खोल सकता है, दुकान का लिंक शेयर कर सकता है और एक ही इनबॉक्स में खरीदारों को जवाब दे सकता है। इसमें विक्रेता स्टोरफ़्रंट, सर्च और प्रोडक्ट शोकेस हैं। मैंने इसका UI डिज़ाइन किया; वेबसाइट किसी दूसरे डेवलपर ने बनाई।"
+        }
+      },
+      "stack": [
+        "E-Commerce",
+        "Marketplace",
+        "Web Application",
+        "Vendor Shops"
       ]
     },
     {

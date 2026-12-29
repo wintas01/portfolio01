@@ -531,7 +531,9 @@ export default function Home() {
                     <div className="min-w-0">
                       {project.badge ? (
                         <span className="mb-1.5 inline-flex items-center rounded-full border border-border bg-muted px-2.5 py-0.5 text-xs font-semibold text-muted-foreground">
-                          {t.projects.templateBadge}
+                          {project.badge === "uiDesign"
+                            ? t.projects.uiDesignBadge
+                            : t.projects.templateBadge}
                         </span>
                       ) : null}
                       <h3 className="text-lg font-bold sm:text-xl">
